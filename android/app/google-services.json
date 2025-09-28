@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130124299362",
+    "project_id": "pay-nic",
+    "storage_bucket": "pay-nic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130124299362:android:57e5697cd571e88196a53b",
+        "android_client_info": {
+          "package_name": "com.cyberpinoleros.pay_nic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOPMqhz71_1bqqupe0Elg-mxgqQVShQp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
